@@ -5,43 +5,28 @@
         <link href="styles.css" rel="stylesheet">
         <title> My Bio </title>
     </head>
+
     <body>
-        <header>
-            <!-- Top area - Personal info -->
-            <section id="personal-info">
-                <div class="profile-container">
-                    <img src="Missing_Texture.png" id="profile-photo">
-                    <address id="myAddress">
-                        <h2> Ilias Mavromatis</h2>
-                        👤 Undergraduate student <br>
-                        🎓 Department of Computer Science &amp; Engineering <br>
-                        📍 University of Ioannina <br>
-                        ✉️ <a href="mailto:cs05958@uoi.gr "> cs05958@uoi.gr </a>
-                    </address>
-                </div>
-            </section>
+        <div class="main-page">
+            <!--Left pp and details-->
+            <aside class="left-sidebar">
+                <img src="Missing_Texture.png" id="profile-photo">
+                        <address id="myAddress">
+                            <h2> Ilias Mavromatis</h2>
+                            👤 Undergraduate student <br>
+                            🎓 Department of Computer Science &amp; Engineering <br>
+                            📍 University of Ioannina <br>
+                            ✉️ <a href="mailto:cs05958@uoi.gr "> cs05958@uoi.gr </a>
+                        </address>
+            </aside>
 
-            <hr>
-
-            <!-- Navigation menu -->
-            <nav class="main-navigation"> 
-                <a href="./index.html"> Home </a>
-                <a href="./courses.html"> Courses </a>
-                <a href="./projects.html"> Projects </a>
-                <a href="./skills.html"> Skills </a>
-                <a href="./interests.html"> Interests </a>
-            </nav>
-        </header>
-        <!-- Up to this line, all files must have the same code -->
-
-        <main>
-            
-            <section id="skills">
-                <h2 class="highlighted"> Skills </h2>
+            <!-- Page Content -->
+            <main class="main-content">
+                <h1>SKILLS</h1>
                 <p style="font-style: italic">
                     "jack-of-all-trades (noun): A versatile person skilled at many different kinds of work rather than just one specialty."
                 </p>
-                <p>
+                <p style="padding-top: 10px; padding-bottom: 25px;">
                     I love learning, being a polymath. Here are some of my most noted skills:
                 </p>
                 <ol>
@@ -49,19 +34,22 @@
                     <li> Web penetration testing </li>
                     <li> ... </li>
                 </ol>
-            </section>
-        </main>
+            </main>
 
+            <!-- Right Navigation -->
+            <nav class="right-navigation">
+                <div class="nav-list">
+                    <a href="./index.html" class="nav-home">Home</a>
+                    <a href="./courses.html">Courses</a>
+                    <a href="./projects.html">Projects</a>
+                    <a href="./skills.html">Skills</a>
+                    <a href="./interests.html">Interests</a>
+                </div>
+            </nav>
+        </div>
+        
         <footer>
-            <div style="text-align: center;">
-                <p>&copy; 2026 Ilias Mavromatis. All rights reserved.</p>
-                <!-- If you don't want the text bellow to appear, put it in comments like this one. -->
-                <p>This website is created for educational purposes.
-                    <span>
-                        All information is provided for demonstration only.
-                    </span>
-                </p>
-            </div>
+            <p>&copy; 2026 Ilias Mavromatis. All rights reserved.</p>
         </footer>
     </body>
-</html>
+    
