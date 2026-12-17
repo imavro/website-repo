@@ -70,7 +70,7 @@ h1 {
 
 .nav-list a:hover {
     color: #ffffff;
-    font-weight: 800; /* Extra bold (use 900 for maximum thickness) */
+    font-weight: 800; 
     text-shadow: 0 0 8px #008F11, 0 0 16px #008F11; /* Crisp white core + soft green aura */
 }
 
@@ -85,7 +85,7 @@ a {
 a:hover {
     color: #ffffff;
     font-weight: 800; /* Extra bold (use 900 for maximum thickness) */
-    text-shadow: 0 0 8px #ffffff, 0 0 16px #4ade80; /* Crisp white core + soft green aura */
+   text-shadow: 0 0 8px #008F11, 0 0 16px #008F11; /* Crisp white core + soft green aura */
 }
 
 footer {
